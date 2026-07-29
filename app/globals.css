@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 全局基础样式：商务风蓝色系 */
+body {
+  @apply bg-gradient-to-b from-brand-100/40 to-slate-50;
+}
